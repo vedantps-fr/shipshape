@@ -1,0 +1,34 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# build output
+dist
+dist-ssr
+
+# local env / secrets
+.env
+.env.*
+!.env.example
+
+# editor and OS noise
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.local
+Thumbs.db
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# test / tooling output
+coverage
+playwright-report
+test-results
+*.tsbuildinfo
