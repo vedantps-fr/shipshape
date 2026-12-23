@@ -78,6 +78,8 @@ react, typescript, vite, vitest, lucide-react, fontsource, github-api, css
 - GitHub repo: https://github.com/vedantps-fr/shipshape
 - Live demo (GitHub Pages): https://vedantps-fr.github.io/shipshape/
 - Demo video: https://youtu.be/YJw9cJx6VGE — "Shipshape: Find What Your Vibe-Coded App Left Exposed | GenHacks 2026" (2:43, embedding on, verified 24 Dec 2026).
+- Devpost project page: https://devpost.com/software/shipshape-fhvp7q
+- GenHacks submission: `1363593-shipshape` (4/5 steps done; track: AI, Agentic Systems, Cybersecurity, and Dev Tools). Finalization: https://devpost.com/submit-to/31787-genhacks/manage/submissions/1363593-shipshape/finalization
 
 ## Submission checklist (GenHacks)
 
