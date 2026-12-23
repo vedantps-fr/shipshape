@@ -1,9 +1,9 @@
 # GenHacks 2026 — Devpost submission copy
 
-Status: **DRAFT — project built, registration done. Video + final submit pending.**
+Status: **READY TO SUBMIT — registered, project built, demo video recorded, repo public + Pages live. Awaiting final user go-ahead.**
 Deadline: 27 Dec 2026, 03:30 IST (26 Dec 2026, 5:00 PM ET). Track to pick: **AI, Agentic Systems, Cybersecurity, and Dev Tools**.
 
-> Do not submit until the user has recorded the demo video (they record their own videos) and given the final go-ahead.
+> Do not submit until the user has given the final go-ahead.
 
 ---
 
@@ -75,15 +75,15 @@ react, typescript, vite, vitest, lucide-react, fontsource, github-api, css
 
 ## Links
 
-- GitHub repo (will be public at submission): https://github.com/vedantps-fr/shipshape
-- Live demo (GitHub Pages, enabled at submission): https://vedantps-fr.github.io/shipshape/
-- Demo video: _to be recorded by Vedant (YouTube, embed on, ≤ 3 minutes)_ — script in `docs/demo-video-script.md`.
+- GitHub repo: https://github.com/vedantps-fr/shipshape
+- Live demo (GitHub Pages): https://vedantps-fr.github.io/shipshape/
+- Demo video: https://youtu.be/YJw9cJx6VGE — "Shipshape: Find What Your Vibe-Coded App Left Exposed | GenHacks 2026" (2:43, embedding on, verified 24 Dec 2026).
 
 ## Submission checklist (GenHacks)
 
 - [x] Register on Devpost (done 23 Dec 2026, solo, source Devpost, terms accepted).
 - [x] Project built, 102 tests passing, production build verified.
-- [ ] Demo video recorded by Vedant (≤ 3 min, YouTube/Vimeo, embedding on).
-- [ ] Security scan of tree + git history; make repo public; flip Pages on; verify live URL.
-- [ ] Fill the Devpost project page (this copy), pick track **AI, Agentic Systems, Cybersecurity, and Dev Tools**.
+- [x] Demo video recorded by Vedant: https://youtu.be/YJw9cJx6VGE (2:43, ≤ 3 min, embedding on).
+- [x] Security scan of tree + git history; make repo public; flip Pages on; verify live URL.
+- [x] Fill the Devpost project page (this copy), pick track **AI, Agentic Systems, Cybersecurity, and Dev Tools**.
 - [ ] Confirm with user, then submit before 27 Dec 2026 03:30 IST.

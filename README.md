@@ -9,6 +9,8 @@ Shipshape scans a public GitHub repo or a local project folder for the mistakes 
 Everything runs in the browser. No backend, no analytics, no code uploaded.
 
 > Built for **GenHacks 2026** — track: **AI, Agentic Systems, Cybersecurity, and Dev Tools**.
+>
+> **Demo video (2:43):** [youtu.be/YJw9cJx6VGE](https://youtu.be/YJw9cJx6VGE)
 
 ---
 
