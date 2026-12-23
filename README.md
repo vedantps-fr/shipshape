@@ -61,7 +61,7 @@ Mark findings as fixed in the report to watch the score climb live, then downloa
 ```bash
 npm install
 npm run dev        # http://127.0.0.1:5173
-npm test           # 99 Vitest tests
+npm test           # 102 Vitest tests
 npm run build      # type-check + production bundle in dist/
 npm run preview    # serve the production build
 ```
@@ -128,7 +128,7 @@ Write a function in the relevant `src/scanner/rules/*.ts` file that returns `Fin
 npm test
 ```
 
-99 Vitest tests cover every rule (positive and negative cases), credential masking, env-file and `.gitignore` edge cases, path normalisation, scoring maths and verdict bands, GitHub URL parsing and error handling, local-folder reading, the fix-kit report and the full demo project scan.
+102 Vitest tests cover every rule (positive and negative cases), credential masking, env-file and `.gitignore` edge cases, path normalisation, scoring maths and verdict bands, GitHub URL parsing and error handling, local-folder reading, the fix-kit report and the full demo project scan.
 
 ## Limitations
 

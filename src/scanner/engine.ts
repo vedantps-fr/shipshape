@@ -16,7 +16,7 @@ export function scanProject(input: ScanInput): ScanResult {
     .map((f) => ({ path: normalizePath(f.path), content: f.content }))
     .filter((f) => typeof f.content === "string" && f.content.length > 0 && f.path.length > 0);
 
-  const findings = runAllRules(files);
+  const findings = runAllRules(files, input.lockfiles);
   const summary = summarize(findings);
   const linesScanned = files.reduce((sum, f) => sum + f.content.split(/\r?\n/).length, 0);
 

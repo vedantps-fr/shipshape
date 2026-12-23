@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
+import { scanProject } from "./engine";
 import { readLocalFolder } from "./local";
+import { hasRule } from "./test-helpers";
 
 function file(content: string, name: string, relativePath?: string): File {
   const f = new File([content], name, { type: "text/plain" });
@@ -35,6 +37,17 @@ describe("readLocalFolder", () => {
       file("lock", "yarn.lock", "app/yarn.lock"),
     ]);
     expect(input.files.map((f) => f.path)).toEqual(["index.js"]);
+  });
+
+  it("still knows a lockfile exists, but ignores ones inside dependencies", async () => {
+    const manifest = file("{}", "package.json", "app/package.json");
+    const own = await readLocalFolder([manifest, file("lock", "package-lock.json", "app/package-lock.json")]);
+    expect(own.lockfiles).toEqual(["package-lock.json"]);
+    expect(hasRule(scanProject(own), "no-lockfile")).toBe(false);
+
+    const nested = await readLocalFolder([manifest, file("lock", "yarn.lock", "app/node_modules/pkg/yarn.lock")]);
+    expect(nested.lockfiles).toEqual([]);
+    expect(hasRule(scanProject(nested), "no-lockfile")).toBe(true);
   });
 
   it("keeps dotfiles such as .env and .gitignore", async () => {

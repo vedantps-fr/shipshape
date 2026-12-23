@@ -40,7 +40,7 @@ Below that, real Supabase footguns: two tables created with RLS off, and a polic
 
 ## 2:20 – 2:38 · Fix kit, real repos, privacy
 
-**On screen:** click **Download fix kit** (show "Fix kit saved"), then open the downloaded Markdown file in a viewer for two seconds (Optional if time). Then click **New scan**, paste a GitHub URL (e.g. `github.com/vedantps-fr/clause-and-effect`), hit **Run pre-flight check**, and show the result: 99/100 · Clear for takeoff with one low finding.
+**On screen:** click **Download fix kit** (show "Fix kit saved"), then open the downloaded Markdown file in a viewer for two seconds (Optional if time). Then click **New scan**, paste a GitHub URL (e.g. `github.com/vedantps-fr/clause-and-effect`), hit **Run pre-flight check**, and show the result: 100/100 · Clear for takeoff.
 
 **Voice:** "When you're done, download the fix kit — a Markdown file with every open finding and its fix, ready to hand to your coding agent. And it works on real repos: paste a public GitHub URL and Shipshape reads it straight from GitHub in the browser — no login, no upload, no code leaving the tab."
 

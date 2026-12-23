@@ -52,13 +52,13 @@ export function finalizeFindings(raw: Finding[]): Finding[] {
   return kept.sort(compareFindings);
 }
 
-export function runAllRules(files: ProjectFile[]): Finding[] {
+export function runAllRules(files: ProjectFile[], lockfiles: string[] = []): Finding[] {
   const raw: Finding[] = [
     ...secretsRules(files),
     ...dataRules(files),
     ...injectionRules(files),
     ...configRules(files),
-    ...readinessRules(files),
+    ...readinessRules(files, lockfiles),
   ];
   return finalizeFindings(raw);
 }

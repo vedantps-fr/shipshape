@@ -11,6 +11,8 @@ export interface ScanInput {
   name: string;
   source: SourceKind;
   files: ProjectFile[];
+  /** Lockfiles that exist in the project. Their contents are never read, only their paths. */
+  lockfiles?: string[];
   branch?: string;
   url?: string;
 }

@@ -1,5 +1,5 @@
 import { MAX_FILE_BYTES, MAX_FILES } from "./engine";
-import { isSkippedPath } from "./filters";
+import { isLockfilePath, isSkippedPath } from "./filters";
 import type { ProjectFile, ScanInput } from "./types";
 
 export interface RepoRef {
@@ -141,6 +141,10 @@ export async function fetchGitHubRepo(
     )
     .slice(0, MAX_FILES);
 
+  const lockfiles = (tree.tree ?? [])
+    .filter((entry) => entry.type === "blob" && isLockfilePath(entry.path))
+    .map((entry) => entry.path);
+
   if (blobs.length === 0) {
     throw new GitHubError("That repo has no readable source files to scan.", "empty");
   }
@@ -198,5 +202,6 @@ export async function fetchGitHubRepo(
     branch,
     url: `https://github.com/${ref.owner}/${ref.repo}`,
     files,
+    lockfiles,
   };
 }

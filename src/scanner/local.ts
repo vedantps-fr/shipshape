@@ -1,5 +1,5 @@
 import { MAX_FILE_BYTES, MAX_FILES } from "./engine";
-import { displayNameFromFolder, isSkippedPath } from "./filters";
+import { displayNameFromFolder, isLockfilePath, isSkippedPath } from "./filters";
 import type { ProjectFile, ScanInput } from "./types";
 
 type RelativeFile = File & { webkitRelativePath?: string };
@@ -38,10 +38,16 @@ export async function readLocalFolder(fileList: FileList | File[]): Promise<Scan
     throw new Error("Couldn't read any text files from that folder. Pick the project's root folder.");
   }
 
+  const lockfiles = all
+    .map((file) => file.webkitRelativePath || file.name)
+    .filter(isLockfilePath)
+    .map((path) => (path.includes("/") ? path.split("/").slice(1).join("/") : path));
+
   files.sort((a, b) => a.path.localeCompare(b.path));
   return {
     name: displayNameFromFolder(all),
     source: "folder",
     files,
+    lockfiles,
   };
 }

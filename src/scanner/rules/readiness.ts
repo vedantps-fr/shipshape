@@ -1,4 +1,5 @@
 import { buildFinding, isExampleEnvFile, isTestFile, normalizePath } from "../helpers";
+import { isLockfilePath } from "../filters";
 import type { Finding, ProjectFile } from "../types";
 
 const RUN_INSTRUCTIONS =
@@ -8,7 +9,7 @@ function basename(path: string): string {
   return normalizePath(path).split("/").pop() || "";
 }
 
-export function readinessRules(files: ProjectFile[]): Finding[] {
+export function readinessRules(files: ProjectFile[], lockfiles: string[] = []): Finding[] {
   const findings: Finding[] = [];
   const paths = files.map((f) => normalizePath(f.path));
 
@@ -148,21 +149,7 @@ export function readinessRules(files: ProjectFile[]): Finding[] {
   // 5. Lockfile when a package manifest exists.
   const manifests = ["package.json", "Cargo.toml", "pyproject.toml", "go.mod", "Gemfile", "composer.json"];
   const hasManifest = paths.some((p) => manifests.includes(basename(p)) && !p.includes("node_modules/"));
-  const lockfiles = [
-    "package-lock.json",
-    "pnpm-lock.yaml",
-    "yarn.lock",
-    "bun.lockb",
-    "bun.lock",
-    "npm-shrinkwrap.json",
-    "Cargo.lock",
-    "poetry.lock",
-    "uv.lock",
-    "go.sum",
-    "Gemfile.lock",
-    "composer.lock",
-  ];
-  const hasLock = paths.some((p) => lockfiles.includes(basename(p)));
+  const hasLock = lockfiles.length > 0 || paths.some(isLockfilePath);
   if (hasManifest && !hasLock) {
     findings.push(
       buildFinding({
@@ -170,7 +157,7 @@ export function readinessRules(files: ProjectFile[]): Finding[] {
         title: "Dependencies are not pinned (no lockfile)",
         severity: "low",
         category: "readiness",
-        path: lockfiles[0],
+        path: "package-lock.json",
         line: 1,
         snippet: "(file missing)",
         why: "There is a package manifest but no lockfile. A fresh clone can resolve newer, broken or compromised dependency versions than the ones you tested with.",

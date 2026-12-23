@@ -40,7 +40,7 @@ Vibe-coded apps fail in the same five places: secrets that ship client-side, dat
 - **Fictional demo repo assembled at runtime**: the fake OpenAI key and Supabase JWTs are built from parts in `src/scanner/demo.ts`, so no real-looking secret sits in the repository source.
 - **Scoring + live recalculation**: critical 12 / high 6 / medium 3 / low 1; any critical ⇒ Grounded; the report recomputes score, verdict, stat counts and category bars as you mark items fixed.
 - **Fix kit export**: Markdown report of every open finding with fix + a "Fixed during review" checklist; includes source, scan stats and verdict.
-- **99 Vitest tests** covering every rule (positive + negative cases), masking, scoring, URL parsing, local folder reading, report generation and the full demo scan.
+- **102 Vitest tests** covering every rule (positive + negative cases), masking, scoring, URL parsing, local folder reading, report generation and the full demo scan.
 
 ## Challenges we ran into
 
@@ -51,7 +51,7 @@ Vibe-coded apps fail in the same five places: secrets that ship client-side, dat
 
 ## Accomplishments we're proud of
 
-- 37 working rules across 5 categories, 99 passing tests, a full demo scan with 17 findings and a live score (25/100 → 100 as you fix).
+- 37 working rules across 5 categories, 102 passing tests, a full demo scan with 17 findings and a live score (25/100 → 100 as you fix).
 - A polished, responsive, accessible interface with a distinct visual identity (inspection sheet / pre-flight stamp) instead of a generic dashboard.
 - Privacy by architecture: no backend, no upload, masked secrets, works offline with a local folder.
 - A real GitHub repo scan works end-to-end in the browser (tested on a 31-file React repo).
@@ -82,7 +82,7 @@ react, typescript, vite, vitest, lucide-react, fontsource, github-api, css
 ## Submission checklist (GenHacks)
 
 - [x] Register on Devpost (done 23 Dec 2026, solo, source Devpost, terms accepted).
-- [x] Project built, 99 tests passing, production build verified.
+- [x] Project built, 102 tests passing, production build verified.
 - [ ] Demo video recorded by Vedant (≤ 3 min, YouTube/Vimeo, embedding on).
 - [ ] Security scan of tree + git history; make repo public; flip Pages on; verify live URL.
 - [ ] Fill the Devpost project page (this copy), pick track **AI, Agentic Systems, Cybersecurity, and Dev Tools**.
