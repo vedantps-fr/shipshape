@@ -1,6 +1,6 @@
 # GenHacks 2026 — Devpost submission copy
 
-Status: **READY TO SUBMIT — registered, project built, demo video recorded, repo public + Pages live. Awaiting final user go-ahead.**
+Status: **SUBMITTED to GenHacks 2026 on 24 Dec 2026 — Devpost shows SUBMITTED, 5/5 steps done.** Still editable until the deadline (27 Dec 2026, 03:30 IST). Project: https://devpost.com/software/shipshape-fhvp7q
 Deadline: 27 Dec 2026, 03:30 IST (26 Dec 2026, 5:00 PM ET). Track to pick: **AI, Agentic Systems, Cybersecurity, and Dev Tools**.
 
 > Do not submit until the user has given the final go-ahead.
@@ -88,4 +88,4 @@ react, typescript, vite, vitest, lucide-react, fontsource, github-api, css
 - [x] Demo video recorded by Vedant: https://youtu.be/YJw9cJx6VGE (2:43, ≤ 3 min, embedding on).
 - [x] Security scan of tree + git history; make repo public; flip Pages on; verify live URL.
 - [x] Fill the Devpost project page (this copy), pick track **AI, Agentic Systems, Cybersecurity, and Dev Tools**.
-- [ ] Confirm with user, then submit before 27 Dec 2026 03:30 IST.
+- [x] User gave final go-ahead ("Yes, submit"); ticked the Official Rules + Devpost ToS agreement and submitted on 24 Dec 2026 — Devpost shows **SUBMITTED**, 5/5 steps done.
